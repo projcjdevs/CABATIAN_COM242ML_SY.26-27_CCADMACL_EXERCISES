@@ -1,0 +1,13 @@
+If,Then,Support,Confidence
+toothed,backbone,0.604,1.0
+hair,breathes,0.426,1.0
+milk,backbone,0.406,1.0
+milk,breathes,0.406,1.0
+airborne,breathes,0.238,1.0
+tail,backbone,0.733,0.987
+catsize,backbone,0.426,0.977
+milk,toothed,0.396,0.976
+milk,hair,0.386,0.951
+airborne,eggs,0.218,0.917
+hair,milk,0.386,0.907
+hair,backbone,0.386,0.907
